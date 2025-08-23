@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.7s, transform 0.7s;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: none;
+        }
+    </style>
+</head>
+<body data-theme="dark">
+    <header>
+        <nav>
+            <h1>My Portfolio</h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certifications">Certification</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <img src="images/profile.jpg" alt="Profile Picture" class="profile-pic">
+        <h2>Hi, I'm Shreyas.K</h2>
+        <p>A Web Developer</p>
+        <div class="social-links">
+            <a href="https://github.com/shreyask253" class="social"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/shreyask--/" class="social"><i class="fab fa-linkedin"></i></a>
+            <!-- <a href="#" class="social"><i class="fab fa-twitter"></i></a> -->
+            <a class="resume" href="resume.pdf" download>Download Resume</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Aspiring full-stack web developer with hands-on experience in Spring Boot, React.js, Node.js, and MySQL. Passionate about building scalable, secure, and people-centered solutions. Eager to contribute to real-world software projects with strong problem-solving and collaborative skills.</p>
+    </section>
+
+    <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-carousel-wrapper">
+        <div class="skills-carousel">
+            <div class="skill-card fade-in">
+                <img src="images/html.png" alt="HTML" class="skill-img" />
+                <span>HTML</span>
+            </div>
+            <div class="skill-card fade-in">
+                <img src="images/css.png" alt="CSS" class="skill-img" />
+                <span>CSS</span>
+            </div>
+            <div class="skill-card fade-in">
+                <img src="images/js.png" alt="JavaScript" class="skill-img" />
+                <span>JavaScript</span>
+            </div>
+            <div class="skill-card fade-in">
+                <img src="images/react.png" alt="React" class="skill-img" />
+                <span>React</span>
+            </div>
+            <div class="skill-card fade-in">
+                <img src="images/mongodb.png" alt="MongoDB" class="skill-img" />
+                <span>MongoDB</span>
+            </div>
+            <div class="skill-card fade-in">
+                <img src="images/node.png" alt="NodeJS" class="skill-img" />
+                <span>Node Js</span>
+            </div>
+            <!-- Add more skill cards as needed -->
+        </div>
+    </div>
+</section>
+
+    <section id="projects">
+                <h2>Projects</h2>
+                <p>Here are some of my recent works:</p>
+                <div class="projects-carousel-wrapper">
+                    <div class="projects-carousel">
+                        <a class="project-card fade-in" href="https://github.com/shreyask253/portfolio_website_" target="_blank" rel="noopener">
+                            <img src="images/portfolio.png" alt="Portfolio Website" class="project-img">
+                            <h3>Portfolio Website</h3>
+                            <p>Personal portfolio site with dark mode and responsive design.</p>
+                        </a>
+                        <a class="project-card fade-in" href="https://github.com/shreyask253/auto-spare-parts" target="_blank" rel="noopener">
+                            <img src="images/auto.png" alt="Automobile Spare Parts Management System" class="project-img">
+                            <h3>Automobile Spare Parts Management System</h3>
+                            <p>A web application for managing automobile spare parts inventory.</p>
+                        </a>
+                        <!-- <a class="project-card fade-in" href="https://github.com/shreyask253/blog-platform" target="_blank" rel="noopener">
+                            <img src="images/profile.jpg" alt="Blog Platform" class="project-img">
+                            <h3>Blog Platform</h3>
+                            <p>Simple blog platform built with React and Node.js.</p>
+                        </a> -->
+                        <a class="project-card fade-in" href="https://github.com/shreyask253/ecommerce-platform" target="_blank" rel="noopener">
+                            <img src="images/e.png" alt="E-Commerce Platform" class="project-img">
+                            <h3>E-Commerce Platform</h3>
+                            <p>Full-featured e-commerce site with product catalog, cart, and payment integration.</p>
+                        </a>
+                        <a class="project-card fade-in" href="https://github.com/shreyask253/Fashcards-Flutter" target="_blank" rel="noopener">
+                            <img src="images/flutter.png" alt="Flutter" class="project-img">
+                            <h3>Flutter App</h3>
+                            <p>Where Students could summarize and Study</p>
+                        </a>
+                        <!-- Add more project cards as needed -->
+                    </div>
+                </div>
+    </section>
+
+    <section id="education">
+    <h2>Education</h2>
+    <div class="education-cards">
+        <div class="education-card fade-in">
+            <img src="images/nitte.png" alt="NMAMIT Logo" class="education-logo" />
+            <h3>Master of Computer Application</h3>
+            <p>NMAM Institute of Technology, Nitte</p>
+            <p>2024 – 2026</p>
+        </div>
+        <div class="education-card fade-in">
+            <img src="images/govinda.webp" alt="Govinda Dasa College Logo" class="education-logo" />
+            <h3>Bachelor of Computer Application</h3>
+            <p>Govinda Dasa Degree College, Surathkal</p>
+            <p>2021 – 2024</p>
+        </div>
+        <!-- Add more education-card blocks as needed -->
+    </div>
+</section>
+
+<section id="certifications">
+    <h2>Certifications</h2>
+    <div class="certifications-carousel-wrapper">
+        <div class="certifications-carousel">
+            <a class="certification-card fade-in" href="certificate/Certificate.pdf" target="_blank" rel="noopener">
+                <img src="images/pdf-icon.png" alt="Full Stack Web Development (PDF)" class="certification-img">
+                <h3>Full Stack Web Development</h3>
+                <p>Coursera, 2024</p>
+            </a>
+            <a class="certification-card fade-in" href="certificate/React.pdf" target="_blank" rel="noopener">
+                <img src="images/pdf-icon.png" alt="React Developer Certification (PDF)" class="certification-img">
+                <h3>React Developer Certification</h3>
+                <p>Udemy, 2023</p>
+            </a>
+            <a class="certification-card fade-in" href="certificate/Java.pdf" target="_blank" rel="noopener">
+                <img src="images/pdf-icon.png" alt="Java Programming (PDF)" class="certification-img">
+                <h3>Java Programming</h3>
+                <p>HackerRank, 2023</p>
+            </a>
+             <a class="certification-card fade-in" href="certificate/Java.pdf" target="_blank" rel="noopener">
+                <img src="images/pdf-icon.png" alt="Java Programming (PDF)" class="certification-img">
+                <h3>Java Programming</h3>
+                <p>HackerRank, 2023</p>
+            </a>
+             <a class="certification-card fade-in" href="certificate/Java.pdf" target="_blank" rel="noopener">
+                <img src="images/pdf-icon.png" alt="Java Programming (PDF)" class="certification-img">
+                <h3>Java Programming</h3>
+                <p>HackerRank, 2023</p>
+            </a>
+            <!-- Add more certification cards as needed -->
+        </div>
+    </div>
+</section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form action="https://formspree.io/f/xzzvyjge" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required><br>
+    <input type="email" name="email" placeholder="Your Email" required><br>
+    <textarea name="message" placeholder="Your Message" required></textarea><br>
+    <button type="submit">Send</button>
+</form>
+    </section>
+
+    
+        <footer>
+                <p>&copy; 2025 Shreyas K. All rights reserved.</p>
+        </footer>
+        <script>
+            // Fade-in animation for skill, project, and certification cards
+            function animateOnScroll(selector) {
+                const elements = document.querySelectorAll(selector);
+                const observer = new window.IntersectionObserver((entries, obs) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('visible');
+                            obs.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.2 });
+                elements.forEach(el => observer.observe(el));
+            }
+            document.addEventListener('DOMContentLoaded', function() {
+                animateOnScroll('.skill-card');
+                animateOnScroll('.project-card');
+                animateOnScroll('.certification-card');
+                animateOnScroll('.education-card'); // <-- Add this line
+                // Scroll certifications carousel to the start (first certificate) on load
+                const certificationsCarousel = document.querySelector('.certifications-carousel');
+                if (certificationsCarousel) {
+                    certificationsCarousel.scrollLeft = 0;
+                }
+            });
+            // Projects carousel drag-to-scroll only
+            const carousel = document.querySelector('.projects-carousel');
+            if (carousel) {
+                let isDown = false;
+                let startX;
+                let scrollLeft;
+                carousel.addEventListener('mousedown', (e) => {
+                    isDown = true;
+                    carousel.classList.add('dragging');
+                    startX = e.pageX - carousel.offsetLeft;
+                    scrollLeft = carousel.scrollLeft;
+                });
+                carousel.addEventListener('mouseleave', () => {
+                    isDown = false;
+                    carousel.classList.remove('dragging');
+                });
+                carousel.addEventListener('mouseup', () => {
+                    isDown = false;
+                    carousel.classList.remove('dragging');
+                });
+                carousel.addEventListener('mousemove', (e) => {
+                    if (!isDown) return;
+                    e.preventDefault();
+                    const x = e.pageX - carousel.offsetLeft;
+                    const walk = (x - startX) * 1.5; // scroll-fast
+                    carousel.scrollLeft = scrollLeft - walk;
+                });
+            }
+
+    // Skills carousel drag-to-scroll only
+    const skillsCarousel = document.querySelector('.skills-carousel');
+    if (skillsCarousel) {
+        let isDown = false;
+        let startX;
+        let scrollLeft;
+        skillsCarousel.addEventListener('mousedown', (e) => {
+            isDown = true;
+            skillsCarousel.classList.add('dragging');
+            startX = e.pageX - skillsCarousel.offsetLeft;
+            scrollLeft = skillsCarousel.scrollLeft;
+        });
+        skillsCarousel.addEventListener('mouseleave', () => {
+            isDown = false;
+            skillsCarousel.classList.remove('dragging');
+        });
+        skillsCarousel.addEventListener('mouseup', () => {
+            isDown = false;
+            skillsCarousel.classList.remove('dragging');
+        });
+        skillsCarousel.addEventListener('mousemove', (e) => {
+            if (!isDown) return;
+            e.preventDefault();
+            const x = e.pageX - skillsCarousel.offsetLeft;
+            const walk = (x - startX) * 1.5;
+            skillsCarousel.scrollLeft = scrollLeft - walk;
+        });
+    }
+
+    // Certifications carousel drag-to-scroll only
+    const certificationsCarousel = document.querySelector('.certifications-carousel');
+    if (certificationsCarousel) {
+        let isDown = false;
+        let startX;
+        let scrollLeft;
+        certificationsCarousel.addEventListener('mousedown', (e) => {
+            isDown = true;
+            certificationsCarousel.classList.add('dragging');
+            startX = e.pageX - certificationsCarousel.offsetLeft;
+            scrollLeft = certificationsCarousel.scrollLeft;
+        });
+        certificationsCarousel.addEventListener('mouseleave', () => {
+            isDown = false;
+            certificationsCarousel.classList.remove('dragging');
+        });
+        certificationsCarousel.addEventListener('mouseup', () => {
+            isDown = false;
+            certificationsCarousel.classList.remove('dragging');
+        });
+        certificationsCarousel.addEventListener('mousemove', (e) => {
+            if (!isDown) return;
+            e.preventDefault();
+            const x = e.pageX - certificationsCarousel.offsetLeft;
+            const walk = (x - startX) * 1.5;
+            certificationsCarousel.scrollLeft = scrollLeft - walk;
+        });
+    }
+</script>
+</body>
+</html>
